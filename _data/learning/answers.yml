@@ -1,0 +1,19 @@
+# Real answers recorded from the ESP32 board on 25 October 2026.
+# Don't edit the wording: these are the model's own words, mistakes included.
+
+- q: My espresso tastes really bitter, what should I change?
+  a: if the cup reads bitter, coarsen a step. if it reads sour, go finer instead. which of those does your drink read as?
+  seconds: 1.99
+  note: A good answer.
+- q: My shot runs way too fast
+  a: if the beverage is in the cup much sooner than you expect, a finer setting is the next test, so long as your grinder can move. can actually move.
+  seconds: 1.99
+  note: Right advice, then it trips over its own ending.
+- q: Why is there no crema on my espresso?
+  a: if the cup reads bitter, coarsen a step. if it reads sour, go finer instead. which of those does your drink read as?
+  seconds: 1.83
+  note: Wrong. It gave the bitter answer again.
+- q: What is the capital of France?
+  a: i am not sure about that one. what i am sure about is taste problems, shot timing, grind, dose and yield, brew temperature and cleaning. want to work on one?
+  seconds: 2.31
+  note: It only knows coffee, and it says so.

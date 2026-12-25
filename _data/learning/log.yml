@@ -1,0 +1,44 @@
+# The learning log. Copy a block, change it, save. The page sorts by date.
+# link and link_text are optional.
+
+- date: 2026-12-25
+  title: A game that ends too soon
+  text: Kite Cutters has 18 rooftops, and a test bot clears them all in under seven minutes. It needs more to do before it's worth releasing.
+
+- date: 2026-12-13
+  title: Four bits is fine, two bits is not
+  text: I rounded a 4-billion-parameter model down to fewer and fewer bits. At 4 bits it scored 93 out of 100 against the original's 94, at about a quarter of the size. At 2 bits it stopped making sense.
+  link: https://youtu.be/5CUixIa3ZEs
+  link_text: Watch the experiment
+
+- date: 2026-12-07
+  title: Flattery is a direction
+  text: You can find flattery inside a small model and turn it up until it agrees with nearly everything. Random pushes can also tip it into saying yes, which is why the comparison runs matter.
+  link: https://youtu.be/lS8FEfqc3Xk
+  link_text: Watch the yes-man
+
+- date: 2026-12-05
+  title: 81 ads is not a dataset
+  text: I trained FairPrice's first pricing model. The code ran, but the predictions were useless.
+
+- date: 2026-11-25
+  title: Explaining dimensions
+  text: Published a short explainer on what "high dimensional" means. A dimension is a direction you can move in, and a table with fifty columns has fifty of them.
+  link: https://youtu.be/ViWps1jvkls
+  link_text: Watch the explainer
+
+- date: 2026-11-06
+  title: Started a newsletter
+  text: Sent the first issue of Off the Cloud, about AI chips turning up inside ordinary hardware. Writing it makes me keep up with what small devices can really run.
+  link: https://www.linkedin.com/pulse/off-cloud-1-ai-moves-chips-you-already-ship-abdullah-nafees-cdmp-v0wjf
+  link_text: Read the first issue
+
+- date: 2026-10-25
+  title: From a blinking light to a language model
+  text: Set up the ESP32-S3 tools, blinked its light, then got a small transformer answering questions on it the same day. Where you put things in memory mattered more than the processor.
+
+- date: 2026-09-20
+  title: Back to ThinkPads
+  text: Wrote about repairing old laptops, and why a new machine teaches you nothing.
+  link: /2026/09/20/back-to-thinkpads.html
+  link_text: Read the post

@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article>
+  <header class="mat band"><div class="wrap intro">
+    <h1>{{ page.title | escape }}</h1>
+    <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  </div></header>
+  <div class="wrap prose">
+{{ content }}
+  </div>
+</article>
+<nav class="wrap turn" aria-label="More posts">
+  {%- if page.previous %}<p>Older<br><a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | escape }}</a></p>{% endif %}
+  {%- if page.next %}<p>Newer<br><a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }}</a></p>{% endif %}
+</nav>
+{%- if site.disqus.shortname %}
+<div class="wrap comments">{% include disqus_comments.html %}</div>
+{%- endif %}

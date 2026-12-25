@@ -1,0 +1,90 @@
+---
+layout: default
+script: /assets/learning.js
+title: Learning
+permalink: /learning/
+description: What Abdullah Nafees is learning and building, with an honest status on every project.
+---
+{%- assign data = site.data.learning -%}
+<section class="mat">
+  <div class="wrap">
+    <div class="intro">
+      <h1>On my workbench</h1>
+      <p>I'm Abdullah, a data and AI advisor with a software engineering background. This is what I'm learning and building in my own time. The light on each thing tells you honestly how it's going.</p>
+    </div>
+    <ul class="things">
+      {%- for p in data.projects %}
+      <li><a class="thing" href="#{{ p.id }}">
+        {% assign art = "bench/" | append: p.object | append: ".svg" %}{% include {{ art }} %}
+        <span class="tape"><i class="led {{ p.status }}" aria-hidden="true"></i>{{ p.short }}<span class="sr">, {{ p.status }}</span></span>
+      </a></li>
+      {%- endfor %}
+    </ul>
+    <ul class="key" aria-label="What the lights mean">
+      <li><i class="led working" aria-hidden="true"></i>Working</li>
+      <li><i class="led testing" aria-hidden="true"></i>Testing</li>
+      <li><i class="led experiment" aria-hidden="true"></i>Experiment</li>
+      <li><i class="led parked" aria-hidden="true"></i>Parked</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap projects" id="projects">
+  <h2>Projects</h2>
+  {%- for p in data.projects %}
+  <article id="{{ p.id }}" class="project">
+    <div>
+      <h3>{{ p.name }}</h3>
+      <p class="status"><i class="led {{ p.status }}" aria-hidden="true"></i>{{ p.status | capitalize }}</p>
+    </div>
+    <div>
+      <p>{{ p.text }}</p>
+      {%- if p.next %}
+      <p><b>Next:</b> {{ p.next }}</p>
+      {%- endif %}
+      {%- if p.link %}
+      <p><a href="{% if p.link contains '://' %}{{ p.link }}{% else %}{{ p.link | relative_url }}{% endif %}">{{ p.link_text }}</a></p>
+      {%- endif %}
+    </div>
+  </article>
+  {%- endfor %}
+</section>
+
+<section class="ask" id="ask">
+  <div class="wrap">
+    <div class="ask-head">
+      <h2>Ask the board</h2>
+      <p>These are real answers I recorded from the ESP32, replayed at the speed it gave them. One is wrong. I left it in.</p>
+    </div>
+    <div class="ask-body">
+      <div class="face" id="face" aria-hidden="true">{% include bench/board.svg %}</div>
+      <dl id="qa">
+        {%- for a in data.answers %}
+        <div data-seconds="{{ a.seconds }}">
+          <dt>{{ a.q }}</dt>
+          <dd><p class="said">{{ a.a }}</p><p class="note">{{ a.note }} <span>{{ a.seconds }} seconds</span></p></dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="wrap log" id="log">
+  <h2>Learning log</h2>
+  <ol>
+    {%- assign entries = data.log | sort: "date" | reverse %}
+    {%- for e in entries %}
+    <li>
+      <time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: "%-d %b %Y" }}</time>
+      <div>
+        <h3>{{ e.title }}</h3>
+        <p>{{ e.text }}</p>
+        {%- if e.link %}
+        <p><a href="{% if e.link contains '://' %}{{ e.link }}{% else %}{{ e.link | relative_url }}{% endif %}">{{ e.link_text }}</a></p>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>

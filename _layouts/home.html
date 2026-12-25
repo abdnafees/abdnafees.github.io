@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{%- assign data = site.data.learning -%}
+<section class="mat">
+  <div class="wrap">
+    <div class="intro">
+      <h1>I build things and take them apart</h1>
+      <p>Then I write down what I learned. I'm Abdullah, from Lahore. By day I advise organisations on data and AI. Off the clock it's small AI models, microcontrollers, browser games and old laptops.</p>
+    </div>
+    <ul class="things few">
+      {%- for p in data.projects limit: 3 %}
+      <li><a class="thing" href="{{ '/learning/' | relative_url }}#{{ p.id }}">
+        {% assign art = "bench/" | append: p.object | append: ".svg" %}{% include {{ art }} %}
+        <span class="tape"><i class="led {{ p.status }}" aria-hidden="true"></i>{{ p.short }}<span class="sr">, {{ p.status }}</span></span>
+      </a></li>
+      {%- endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/learning/' | relative_url }}">See everything on my workbench</a></p>
+  </div>
+</section>
+
+<section class="wrap log">
+  <h2>Writing</h2>
+  <ol>
+    {%- for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      <div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | strip | truncatewords: 28 }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="wrap log latest">
+  <h2>Lately on the bench</h2>
+  <ol>
+    {%- assign entries = data.log | sort: "date" | reverse %}
+    {%- for e in entries limit: 3 %}
+    <li>
+      <time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: "%-d %b %Y" }}</time>
+      <div><h3>{{ e.title }}</h3><p>{{ e.text }}</p></div>
+    </li>
+    {%- endfor %}
+  </ol>
+  <p class="all"><a href="{{ '/learning/' | relative_url }}#log">Read the whole log</a></p>
+</section>

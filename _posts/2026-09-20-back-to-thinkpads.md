@@ -2,6 +2,7 @@
 layout: post
 title: "Back to ThinkPads"
 date: 2026-09-20
+description: "How a gutted X230 turned into a hobby, and why old laptops teach you more than new ones."
 ---
 
 The night before, I broke the screen on my HP ProBook 450. So I pulled its RAM and SSD out, put them in my pocket, and the next morning walked into Hafeez Center with 8,000 rupees of my own money looking for a machine with nothing in it.

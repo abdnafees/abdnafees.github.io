@@ -1,0 +1,86 @@
+# One block per project. Order here is the order on the page.
+# status:  working | testing | experiment | parked
+# object:  a drawing in _includes/bench/ (board, dial, kite, laptop, gamepad, tag, paper, box)
+# link:    optional. Leave it out if there is nothing public to show.
+
+- id: esp32
+  name: A language model on an ESP32
+  short: ESP32 board
+  object: board
+  status: working
+  text: >
+    An open-source espresso assistant with 8.9 million parameters, running on a
+    small microcontroller board with no internet connection. I didn't train it. I got it
+    built, flashed and measured, and it answers at about 60 to 70 ms per word.
+  next: Run TensorFlow's starter example on the same board, then train a model of my own.
+  link: https://github.com/slvDev/esp32-ai
+  link_text: The open-source project
+
+- id: ai-experiments
+  name: Strange experiments on AI
+  short: AI experiments
+  object: dial
+  status: working
+  text: >
+    I change something inside a small AI model on my laptop, measure what happens,
+    and turn it into a video. So far I have turned one into a yes-man and
+    rounded another's numbers down until it stopped making sense.
+  next: Finish the one where I tamper with four models and ask if they noticed.
+  link: https://www.youtube.com/@brownnerd
+  link_text: Watch on YouTube
+
+- id: kite-cutters
+  name: Kite Cutters
+  short: Kite Cutters
+  object: kite
+  status: testing
+  text: >
+    A 3D browser game about kite battles over the rooftops of an old walled city.
+    Cross a rival's string, sweep to cut it, and catch the kite as it falls.
+    It has 18 rooftops and 18 rivals, and it isn't out yet.
+  next: Watch people play it without any help from me.
+
+- id: off-the-cloud
+  name: Off the Cloud
+  short: Newsletter
+  object: paper
+  status: working
+  text: >
+    My newsletter about AI that runs on your own device instead of someone's
+    server: what came out, what hardware it needs, and what to try at the weekend.
+    Seven issues so far.
+  next: Keep it going, one short issue at a time.
+  link: https://www.linkedin.com/newsletters/off-the-cloud-7522750354879483904/
+  link_text: Read it on LinkedIn
+
+- id: thinkpads
+  name: Old ThinkPads
+  short: Old ThinkPads
+  object: laptop
+  status: working
+  text: >
+    A T450 and an X270, both running again. The X270 has lines in its
+    screen and two dead batteries, so it only works plugged in.
+  link: /2026/09/20/back-to-thinkpads.html
+  link_text: Read why I went back
+
+- id: earlier-games
+  name: Glow Bikes and Shadows of the Kiku Throne
+  short: Earlier games
+  object: gamepad
+  status: experiment
+  text: >
+    Two browser games I built before Kite Cutters: a neon arena where your bike
+    leaves a wall of light, and a sword-fighting climb through a palace
+    in a storm. They run on my machine and I'm not working on them now.
+
+- id: fairprice
+  name: FairPrice
+  short: FairPrice
+  object: tag
+  status: parked
+  text: >
+    A tool to tell you whether a used laptop is fairly priced. The code works, but the
+    prices don't: with only 81 ads to learn from, its typical miss on 16 test
+    ads was bigger than the real price.
+  next: Nothing until there is far more data.

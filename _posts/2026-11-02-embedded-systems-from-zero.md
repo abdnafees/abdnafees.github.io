@@ -57,4 +57,4 @@ Nobody else has that project, and it's the one you'll actually finish because yo
 
 ---
 
-I'm documenting my own way back into this, from reviving old ThinkPads to Linux to eventually running ML on tiny devices. Follow along on [Instagram](https://www.instagram.com/_brownnerd/), [X](https://x.com/_brownnerd) and [YouTube](https://www.youtube.com/brownnerd).
+I'm documenting my own way back into this, from reviving old ThinkPads to Linux to eventually running ML on tiny devices. Follow along on [Instagram](https://www.instagram.com/_brownnerd/), [X](https://x.com/_brownnerd) and [YouTube](https://www.youtube.com/@brownnerd).

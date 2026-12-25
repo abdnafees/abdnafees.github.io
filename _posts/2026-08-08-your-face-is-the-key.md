@@ -2,6 +2,7 @@
 layout: post
 title: "Your Face Is The Key"
 date: 2026-08-08
+description: "The face-recognition doorbell we built in 2018, why it won, and why it stopped."
 ---
 
 That was the tagline on our pitch deck in 2018. Two computer science undergrads at a liberal arts college in Lahore, a Raspberry Pi in a plywood box we cut ourselves, and a claim that sounded absurd coming from us: that we could build a doorbell which recognised your face and let you in.

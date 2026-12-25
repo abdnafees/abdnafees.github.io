@@ -2,7 +2,7 @@ title: Abdullah Nafees
 author: Abdullah Nafees
 email: abdullahnafees23 [at] gmail [dot] com
 description: >
-  Software Engineer from Lahore
+  Data and AI advisor, software engineer and tinkerer in Lahore
 youtube_username: brownnerd
 instagram_username: _brownnerd
 twitter_username: _brownnerd
@@ -14,10 +14,12 @@ disqus:
 # Build settings
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
 
 theme: minima
 
 header_pages:
+  - learning.html
   - about.md
 
 minima:
@@ -27,7 +29,7 @@ social_links:
   - {platform: github, user_url: "https://github.com/abdnafees"}
   - {platform: linkedin, user_url: "https://www.linkedin.com/in/abdnafees"}
   - {platform: x, user_url: "https://x.com/_brownnerd"}
-  - {platform: youtube, user_url: "https://www.youtube.com/brownnerd"}
+  - {platform: youtube, user_url: "https://www.youtube.com/@brownnerd"}
 
 # Exclude from processing.
 # The following items will not be processed, by default.
@@ -48,3 +50,11 @@ social_links:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - preview.sh
+  - vendor
+  - assets/images/README.md
