@@ -4,9 +4,12 @@ layout: default
 {%- assign data = site.data.learning -%}
 <section class="mat">
   <div class="wrap">
-    <div class="intro">
-      <h1>I build things and take them apart</h1>
-      <p>Then I write down what I learned. I'm Abdullah, from Lahore. By day I advise organisations on data and AI. Off the clock it's small AI models, microcontrollers, browser games and old laptops.</p>
+    <div class="hello">
+      <div class="intro">
+        <h1>I build things and take them apart</h1>
+        <p>Then I write down what I learned. I'm Abdullah, from Lahore. By day I advise organisations on data and AI. Off the clock it's small AI models, microcontrollers, browser games and old laptops.</p>
+      </div>
+      <img class="portrait" src="{{ '/assets/images/me/portrait.jpg' | relative_url }}" alt="Illustrated portrait of Abdullah Nafees, with a beard and glasses, in front of machinery" width="460" height="460">
     </div>
     <ul class="things few">
       {%- for p in data.projects limit: 3 %}
