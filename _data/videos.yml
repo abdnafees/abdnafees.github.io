@@ -1,0 +1,17 @@
+# Videos on the home page, in this order. Keep it to three.
+# image: a 16:9 JPEG in assets/images/videos/
+
+- title: I Taught an AI Chess in 1 Hour. It Won't Accept Its Queen Is Dead.
+  text: I took its queen. It kept trying to move her, 29 times in one game.
+  link: https://www.youtube.com/watch?v=KyyQmCGUYNE
+  image: chess.jpg
+
+- title: I Turned an AI Into a Yes-Man. Then I Tried to Cure It.
+  text: I turned up one thing inside a small model, flattery, and it told me to drive home after drinks.
+  link: https://www.youtube.com/watch?v=lS8FEfqc3Xk
+  image: yes-man.jpg
+
+- title: I Squeezed an AI Until It Broke
+  text: At 3 bits it calmly showed its working and got 93 × 14 = 1299. It's 1302.
+  link: https://www.youtube.com/watch?v=5CUixIa3ZEs
+  image: squeeze.jpg

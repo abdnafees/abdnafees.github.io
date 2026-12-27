@@ -20,19 +20,45 @@ layout: default
   </div>
 </section>
 
+<section class="wrap watch" id="videos">
+  <h2>I break AI on YouTube</h2>
+  <p class="lead">My channel is Brown Nerd. I change something inside a small model, measure what happens, and show you.</p>
+  <ul class="cards">
+    {%- for v in site.data.videos %}
+    <li><a href="{{ v.link }}">
+      <img src="{{ '/assets/images/videos/' | append: v.image | relative_url }}" alt="" width="800" height="450" loading="lazy">
+      <h3>{{ v.title }}</h3>
+    </a><p>{{ v.text }}</p></li>
+    {%- endfor %}
+  </ul>
+  <p class="all"><a class="button" href="https://www.youtube.com/@brownnerd">Watch Brown Nerd on YouTube</a></p>
+</section>
+
+{%- assign bench = site.static_files | where_exp: "f", "f.path contains '/assets/images/bench/'" | map: "name" %}
+{%- if bench.size > 0 %}
+<section class="wrap photos" id="photos">
+  <h2>Ten years of cheap hardware</h2>
+  <ul>
+    {%- for p in site.data.photos %}
+    {%- if bench contains p.file %}
+    <li><figure>
+      <img src="{{ '/assets/images/bench/' | append: p.file | relative_url }}" alt="{{ p.alt | escape }}" loading="lazy">
+      <figcaption>{{ p.caption }}</figcaption>
+    </figure></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
 <section class="wrap log">
   <h2>Writing</h2>
   <ol>
-    {%- for post in site.posts %}
-    <li>
-      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %b %Y" }}</time>
-      <div>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-        <p>{{ post.description | default: post.excerpt | strip_html | strip | truncatewords: 28 }}</p>
-      </div>
-    </li>
+    {%- for post in site.posts limit: 3 %}
+    {% include post-item.html post=post %}
     {%- endfor %}
   </ol>
+  <p class="all"><a href="{{ '/blog/' | relative_url }}">Read all posts</a></p>
 </section>
 
 <section class="wrap log latest">

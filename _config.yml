@@ -19,6 +19,7 @@ theme: minima
 
 header_pages:
   - learning.html
+  - blog.html
   - about.md
 
 minima:

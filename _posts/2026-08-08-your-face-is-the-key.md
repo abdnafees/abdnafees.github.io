@@ -2,6 +2,7 @@
 layout: post
 title: "Your Face Is The Key"
 date: 2026-08-08
+image: /assets/images/bench/seric-door-2018.jpg
 description: "The face-recognition doorbell we built in 2018, why it won, and why it stopped."
 ---
 
@@ -19,7 +20,11 @@ The framing we opened every pitch with was this: people have been opening doors 
 
 We checked what already existed — Ring, Chui, Amazon Key, Abode. Some of them streamed video. One of them unlocked doors. None of them did facial recognition. That gap was the entire thesis.
 
+{% include figure.html src="/assets/images/bench/seric-door-2018.jpg" alt="A small wooden door with an electric lock, wired to a Raspberry Pi and a power board" caption="March 2018: the demo door, lock and all." %}
+
 The enclosure was plywood. The demo ran off a ThinkPad on a classroom desk. It looked exactly like what it was: two students who had figured out something real with almost no budget.
+
+{% include figure.html src="/assets/images/bench/seric-unit-2018.jpg" alt="A black box with a Raspberry Pi camera, a buzzer and a blue button on the front" caption="June 2018: the unit itself." width="60%" %}
 
 ## The part I was actually good at
 

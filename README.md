@@ -24,7 +24,11 @@ For a new project, copy a block, give it a new `id`, and pick a drawing for `obj
 
 ## Write a blog post
 
-Add `_posts/YYYY-MM-DD-some-title.md`. Copy the top of an existing post. Add a one-line `description`: the home page shows it under the title.
+Add `_posts/YYYY-MM-DD-some-title.md`. Copy the top of an existing post. Add a one-line `description`: the Blog page shows it under the title. The home page lists the newest three posts.
+
+## Change the videos or photos on the home page
+
+Videos are in `_data/videos.yml`, with thumbnails in `assets/images/videos/`. Photos are in `_data/photos.yml`, with files in `assets/images/bench/`. Remove location data from a photo before you add it.
 
 ## Change the About page or footer links
 

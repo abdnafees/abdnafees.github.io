@@ -23,8 +23,9 @@
   status: working
   text: >
     I change something inside a small AI model on my laptop, measure what happens,
-    and turn it into a video. So far I have turned one into a yes-man and
-    rounded another's numbers down until it stopped making sense.
+    and turn it into a video. So far I have turned one into a yes-man, rounded
+    another's numbers down until it stopped making sense, and taught a third chess in
+    an hour. It tried to move its captured queen 29 times.
   next: Finish the one where I tamper with four models and ask if they noticed.
   link: https://www.youtube.com/@brownnerd
   link_text: Watch on YouTube
@@ -72,7 +73,8 @@
   text: >
     Two browser games I built before Kite Cutters: a neon arena where your bike
     leaves a wall of light, and a sword-fighting climb through a palace
-    in a storm. They run on my machine and I'm not working on them now.
+    in a storm. Glow Bikes is out on itch.io. Kiku Throne only runs on my
+    machine, and I'm not working on it now.
 
 - id: fairprice
   name: FairPrice

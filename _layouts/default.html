@@ -18,7 +18,9 @@
       <nav aria-label="Site">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/learning/' | relative_url }}"{% if page.url == '/learning/' %} aria-current="page"{% endif %}>Learning</a>
+        <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% elsif page.layout == 'post' %} aria-current="true"{% endif %}>Blog</a>
         <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+        <a href="https://www.youtube.com/@brownnerd">YouTube</a>
       </nav>
     </div>
   </header>

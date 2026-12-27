@@ -1,0 +1,27 @@
+# Photos on the home page. A photo only shows once its file is in assets/images/bench/.
+# Remove location data from every photo before adding it: this repo is public.
+# Landscape photos first, then portrait ones, so the rows line up.
+
+- file: boards-2016.jpg
+  alt: A NodeMCU, an Arduino Uno and a Raspberry Pi in a row on a wooden desk
+  caption: "2016: NodeMCU, Arduino, Raspberry Pi"
+
+- file: seric-door-2018.jpg
+  alt: A small wooden door with an electric lock, wired to a Raspberry Pi and a power board
+  caption: "2018: a door that knew your face"
+
+- file: two-thinkpads-2019.jpg
+  alt: A ThinkPad X230 running Ubuntu beside a larger ThinkPad running Windows 10
+  caption: "2019: the X230 gets company"
+
+- file: seric-unit-2018.jpg
+  alt: A black box with a Raspberry Pi camera, a buzzer and a blue button on the front
+  caption: "2018: the doorbell itself"
+
+- file: casio-2020.jpg
+  alt: A Casio F-91W watch lying across an open ThinkPad, beside the ThinkPad logo
+  caption: "2020: two things that don't die"
+
+- file: x270.jpg
+  alt: A ThinkPad X270 on a woven tablecloth with a terminal open on Ubuntu
+  caption: "2026: the X270, plugged in"

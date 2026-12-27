@@ -25,9 +25,13 @@ But the keyboard was just the doorway. What kept me was the fact that every sing
 
 Coming from a world where laptops were sealed boxes you sent to a shop, this was a revelation.
 
+{% include figure.html src="/assets/images/bench/two-thinkpads-2019.jpg" alt="A ThinkPad X230 running Ubuntu beside a larger ThinkPad running Windows 10" caption="July 2019: the X230 is on the left." %}
+
 ## Then the T460s showed up
 
 An uncle sent one over from Australia a while later. Thinner, faster, and suddenly I had two machines instead of one — which meant I had a spare, which meant I could take risks.
+
+{% include figure.html src="/assets/images/bench/desk-2020.jpg" alt="A ThinkPad running Ubuntu on a desk, with books on one side and a pile of cables on the other" caption="My desk, February 2020." %}
 
 That's when the actual learning started. Because you only really learn hardware when breaking something isn't fatal.
 
@@ -39,9 +43,13 @@ None of this is hard. That's the point. It's just not taught, and everyone acts 
 
 ## Why I stopped and why I'm back
 
-I drifted. Newer machines, real work, the usual. For a few years my laptops were just laptops — things that worked, that I didn't think about, and that I definitely didn't open.
+I drifted. Newer machines, real work, the usual. For a few years my laptops were just laptops — things that worked, that I didn't think about, and that I definitely didn't open. In the middle of 2023 I sold the X230 and the T460s.
+
+{% include figure.html src="/assets/images/bench/work-thinkpad-2020.jpg" alt="The corner of a ThinkPad keyboard with Intel Core i7 and Radeon RX stickers on the palm rest" caption="The work ThinkPad, September 2020." width="60%" %}
 
 Now there's a T450 and an X270 on the bench, both running. The T450 has been a whole saga on its own. The X270 is an i7-7500U with a screen that has lines in it and two batteries that are completely dead, which means it runs on mains only, which means it's exactly the kind of machine nobody else wants and I find perfect.
+
+{% include figure.html src="/assets/images/bench/t450.jpg" alt="A ThinkPad T450 on a woven tablecloth with a terminal open on Ubuntu" caption="The T450, September 2026." width="60%" %}
 
 Because that's the thing about old ThinkPads in 2026. They're cheap. Parts exist. Batteries, keyboards, palmrests, screens, DC jacks — all of it, all still available, for a machine that shipped a decade ago. Try that with anything else at the same price.
 

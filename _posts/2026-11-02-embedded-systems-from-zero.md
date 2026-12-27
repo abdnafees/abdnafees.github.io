@@ -26,6 +26,8 @@ Every board you'll touch runs C, runs Linux, or both. Pointers, memory, the term
 
 ESP32 or a Raspberry Pi. Not five boards. Pick one and stay with it.
 
+{% include figure.html src="/assets/images/bench/boards-2016.jpg" alt="A NodeMCU, an Arduino Uno and a Raspberry Pi in a row on a wooden desk" caption="A NodeMCU, an Arduino and a Raspberry Pi on my desk in 2016." %}
+
 The whole curriculum for month one is three steps:
 
 1. Blink an LED.
