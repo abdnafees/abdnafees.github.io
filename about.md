@@ -7,6 +7,11 @@ portrait_alt: Illustrated portrait of Abdullah Nafees, with a beard and glasses,
 permalink: /about/
 lead: I build things, take them apart, and write down what I learned.
 description: Abdullah Nafees, a data and AI advisor, software engineer and tinkerer in Lahore, on makerspaces, a face-recognition doorbell, and starting again.
+image:
+  path: /assets/images/share/about.jpg
+  width: 1200
+  height: 630
+  alt: "Hi, I'm Abdullah"
 ---
 
 I live in Lahore and work in data and AI advisory: strategy, analytics platforms, and getting AI to do something useful. I came to it from software engineering, so I still like to build the thing as well as talk about it.

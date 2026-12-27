@@ -2,8 +2,12 @@
 layout: post
 title: "How I'd learn embedded systems from zero (again)"
 date: 2026-11-02
-image: /assets/images/bench/boards-2016.jpg
 description: "The order I'd do it in, the free resources, and what to buy at Hall Road."
+image:
+  path: /assets/images/share/embedded-systems-from-zero.jpg
+  width: 1200
+  height: 630
+  alt: "How I'd learn embedded systems from zero (again)"
 ---
 
 If you came here from Instagram after commenting LAB: welcome. This is everything from the carousel, in order, with links.

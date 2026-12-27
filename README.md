@@ -32,7 +32,7 @@ Videos are in `_data/videos.yml`, with thumbnails in `assets/images/videos/`. Ph
 
 ## Change the About page or footer links
 
-About is `about.md`. Its picture is `assets/images/me/portrait.jpg`: replace that file with a square photo to change it. The picture shown when the site is shared is `assets/images/share-card.jpg`. Footer links are in `_data/social.yml`.
+About is `about.md`. Its picture is `assets/images/me/portrait.jpg`: replace that file with a square photo to change it. The picture shown when a link is shared is set by `image` at the top of each page or post, and the files are in `assets/images/share/` (1200 × 630). A page without one uses `assets/images/share-card.jpg`. Footer links are in `_data/social.yml`.
 
 The look of the whole site is one file, `assets/site.css`.
 
