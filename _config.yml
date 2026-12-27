@@ -8,6 +8,8 @@ twitter_username: _brownnerd
 github_username: abdnafees
 linkedin_username: abdnafees
 url: "https://abdnafees.github.io"
+# Post dates are Lahore time. Without this, GitHub hides a new post until 5 AM here.
+timezone: Asia/Karachi
 disqus:
   shortname: "abdullahnafees"
 # Build settings
