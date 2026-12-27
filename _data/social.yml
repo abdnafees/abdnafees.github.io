@@ -1,4 +1,6 @@
 # Links in the footer of every page.
+- name: Email
+  url: mailto:abdullahnafees23@gmail.com
 - name: YouTube
   url: https://www.youtube.com/@brownnerd
 - name: GitHub

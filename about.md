@@ -82,4 +82,4 @@ You can also find me as **brownnerd** on [YouTube](https://www.youtube.com/@brow
 - **Oct:** Founded M-Lab, a makerspace at Forman Christian College.
 - Through to 2018: a long run of IoT controllers, including *hakuna-matata*, home automation on a Raspberry Pi talking to a NodeMCU ESP8266.
 
-If you want to talk about any of it, message me on [LinkedIn](https://www.linkedin.com/in/abdnafees) or [X](https://x.com/_brownnerd).
+If you want to talk about any of it, email me at [abdullahnafees23@gmail.com](mailto:abdullahnafees23@gmail.com), or message me on [LinkedIn](https://www.linkedin.com/in/abdnafees) or [X](https://x.com/_brownnerd).
