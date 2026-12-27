@@ -2,6 +2,7 @@
 layout: post
 title: "Back to ThinkPads"
 date: 2026-09-20
+image: /assets/images/bench/two-thinkpads-2019.jpg
 description: "How a gutted X230 turned into a hobby, and why old laptops teach you more than new ones."
 ---
 

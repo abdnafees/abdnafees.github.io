@@ -17,6 +17,17 @@ plugins:
 
 theme: minima
 
+# Picture shown when a page is shared. A page or post can set its own `image`.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/share-card.jpg
+        width: 1200
+        height: 630
+        alt: "Abdullah Nafees: I build things and take them apart"
+
 header_pages:
   - learning.html
   - blog.html

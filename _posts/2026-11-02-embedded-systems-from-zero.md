@@ -2,6 +2,7 @@
 layout: post
 title: "How I'd learn embedded systems from zero (again)"
 date: 2026-11-02
+image: /assets/images/bench/boards-2016.jpg
 description: "The order I'd do it in, the free resources, and what to buy at Hall Road."
 ---
 

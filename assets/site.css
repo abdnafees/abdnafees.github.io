@@ -48,6 +48,9 @@ a:hover{color:var(--red)}
 .intro h1{font-size:clamp(2.75rem,6.2vw,4.75rem);letter-spacing:-.015em}
 .intro p{max-width:34rem;font-size:1.125rem;background:var(--mat);box-shadow:0 0 0 .5rem var(--mat)}
 .intro h1{background:var(--mat);box-shadow:0 0 0 .5rem var(--mat);justify-self:start}
+.hello{display:grid;gap:2rem;align-items:center}
+.portrait{width:min(60vw,17rem);height:auto;border:.6rem solid var(--chalk);box-shadow:.6rem .7rem 0 var(--mat-deep);transform:rotate(2deg);margin:.25rem 0 1rem .5rem}
+@media (min-width:48rem){.hello{grid-template-columns:1fr auto}.portrait{margin:0 1.5rem 1rem 0}}
 .things{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem 1rem;margin-block:2.5rem 2rem}
 .thing{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;color:var(--ink);text-decoration:none}
 .thing:hover{color:var(--ink)}

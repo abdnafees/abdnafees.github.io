@@ -1,6 +1,9 @@
 ---
 layout: page
 title: About
+heading: Hi, I'm Abdullah
+portrait: /assets/images/me/portrait.jpg
+portrait_alt: Illustrated portrait of Abdullah Nafees, with a beard and glasses, in front of machinery
 permalink: /about/
 lead: I build things, take them apart, and write down what I learned.
 description: Abdullah Nafees, a data and AI advisor, software engineer and tinkerer in Lahore, on makerspaces, a face-recognition doorbell, and starting again.
@@ -10,14 +13,16 @@ I live in Lahore and work in data and AI advisory: strategy, analytics platforms
 
 Before all that I spent my university years in makerspaces: running one, being a resident designer in another, and putting a lot of Raspberry Pis inside boxes I cut myself. Then I stopped for a while. Now I've started again, in a room in my house, with a pile of dead hardware and no deadline.
 
+{% include figure.html src="/assets/images/bench/seric-unit-2018.jpg" alt="A black box with a Raspberry Pi camera, a buzzer and a blue button on the front" caption="One of those boxes: a doorbell that knew your face, 2018." width="60%" %}
+
 These days I work on four things in my own time:
 
-- **Small AI models.** I change something inside a model on my laptop, measure what happens, and make a video about it.
+- **Small AI models.** I change something inside a model on my laptop, measure what happens, and make a video about it on [Brown Nerd](https://www.youtube.com/@brownnerd). The last one learned chess in an hour and wouldn't accept that its queen was gone.
 - **Microcontrollers.** I have a language model answering coffee questions on an ESP32 board. Next I want to run one I trained myself.
-- **Browser games.** The current one is Kite Cutters, about kite battles over an old walled city. It isn't out yet.
+- **Browser games.** Glow Bikes is out on itch.io. The current one is Kite Cutters, about kite battles over an old walled city. It isn't out yet.
 - **A newsletter.** [Off the Cloud](https://www.linkedin.com/newsletters/off-the-cloud-7522750354879483904/) covers AI that runs on your own device.
 
-The [Learning page](/learning/) shows how each one is really going, including what I parked and what didn't work.
+The [Learning page](/learning/) shows how each one is really going, including what I parked and what didn't work. The longer stories are on the [blog](/blog/).
 
 You can also find me as **brownnerd** on [YouTube](https://www.youtube.com/@brownnerd), [X](https://x.com/_brownnerd), [Instagram](https://www.instagram.com/_brownnerd/) and [Discord](https://discord.com/invite/NmAVJGgw3F).
 
@@ -30,7 +35,7 @@ You can also find me as **brownnerd** on [YouTube](https://www.youtube.com/@brow
 - **Oct:** Got an open-source language model running on an ESP32 board.
 - **Nov:** Started Off the Cloud, a newsletter about on-device AI.
 - **Nov:** Went back to making videos. The newer ones are mostly in English, about experiments on small AI models.
-- **Dec:** Turned an AI into a yes-man, squeezed another until it broke, and built Kite Cutters.
+- **Dec:** Turned an AI into a yes-man, squeezed another until it broke, and taught a third to play chess. Built Kite Cutters, and put Glow Bikes on itch.io.
 
 ### 2025
 

@@ -1,7 +1,12 @@
 ---
 layout: default
 ---
-<header class="mat band"><div class="wrap intro"><h1>{{ page.title | escape }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}</div></header>
+<header class="mat band"><div class="wrap{% if page.portrait %} hello{% endif %}">
+  <div class="intro"><h1>{{ page.heading | default: page.title | escape }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}</div>
+  {%- if page.portrait %}
+  <img class="portrait" src="{{ page.portrait | relative_url }}" alt="{{ page.portrait_alt | escape }}" width="460" height="460">
+  {%- endif %}
+</div></header>
 <div class="wrap prose">
 {{ content }}
 </div>
