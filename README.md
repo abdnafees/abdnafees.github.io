@@ -1,6 +1,6 @@
 # abdnafees.github.io
 
-My blog, plus the [Learning page](https://abdnafees.github.io/learning/): what I'm building, how it's going, and a dated log.
+My blog, plus the [Learning page](https://abdullahnafees.com/learning/): what I'm building, how it's going, and a dated log.
 
 ## Add a log entry
 
