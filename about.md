@@ -24,7 +24,7 @@ These days I work on four things in my own time:
 
 - **Small AI models.** I change something inside a model on my laptop, measure what happens, and make a video about it on [Brown Nerd](https://www.youtube.com/@brownnerd). The last one learned chess in an hour and wouldn't accept that its queen was gone.
 - **Microcontrollers.** I have a language model answering coffee questions on an ESP32 board. Next I want to run one I trained myself.
-- **Browser games.** Glow Bikes is out on itch.io. The current one is Kite Cutters, about kite battles over an old walled city. It isn't out yet.
+- **Browser games.** [Glow Bikes](https://warload23.itch.io/glow-bikes) is out on itch.io. So is the current one, [Kite Cutters](https://warload23.itch.io/kite-cutters), about kite battles over an old walled city.
 - **A newsletter.** [Off the Cloud](https://www.linkedin.com/newsletters/off-the-cloud-7522750354879483904/) covers AI that runs on your own device.
 
 The [Learning page](/learning/) shows how each one is really going, including what I parked and what didn't work. The longer stories are on the [blog](/blog/).

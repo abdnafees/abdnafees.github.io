@@ -38,8 +38,21 @@
   text: >
     A 3D browser game about kite battles over the rooftops of an old walled city.
     Cross a rival's string, sweep to cut it, and catch the kite as it falls.
-    It has 18 rooftops and 18 rivals, and it isn't out yet.
+    It has 18 rooftops and 18 rivals, and it's out on itch.io.
   next: Watch people play it without any help from me.
+  link: https://warload23.itch.io/kite-cutters
+  link_text: Play Kite Cutters
+
+- id: packet-defender
+  name: Packet Defender
+  short: Packet Defender
+  object: box
+  status: testing
+  text: >
+    A tower defense game where the enemies are network traffic. Every packet carries a
+    port number, and a filter blocks everything on its port, customers included, so the
+    cheap answer is not always the right one. It has a 12-client story and isn't out yet.
+  next: Find out if it's fun for someone who has never heard of a port.
 
 - id: off-the-cloud
   name: Off the Cloud
@@ -75,6 +88,9 @@
     leaves a wall of light, and a sword-fighting climb through a palace
     in a storm. Glow Bikes is out on itch.io. Kiku Throne only runs on my
     machine, and I'm not working on it now.
+  next: Test an Android version of Glow Bikes on a real phone.
+  link: https://warload23.itch.io/glow-bikes
+  link_text: Play Glow Bikes
 
 - id: fairprice
   name: FairPrice

@@ -1,6 +1,22 @@
 # The learning log. Copy a block, change it, save. The page sorts by date.
 # link and link_text are optional.
 
+- date: 2026-12-28
+  title: Blocking a port blocks everyone
+  text: Started Packet Defender, a tower defense game about network ports. If you close port 80 to stop an attack, you turn away the shoppers using it too. The game is about living with that choice.
+
+- date: 2026-12-27
+  title: It learned chess, then lost track
+  text: I gave a small model one hour of chess training. Before it, 18 of its 100 moves were legal. After it, 69 were. But once a game passed 21 moves, only 7 of 21 were legal, and in one game it tried to move its captured queen 29 times.
+  link: https://youtu.be/KyyQmCGUYNE
+  link_text: Watch the chess experiment
+
+- date: 2026-12-26
+  title: Put a game in front of strangers
+  text: Glow Bikes went public on itch.io, free to play. I want to know when people stop playing, and why.
+  link: https://warload23.itch.io/glow-bikes
+  link_text: Play Glow Bikes
+
 - date: 2026-12-25
   title: A game that ends too soon
   text: Kite Cutters has 18 rooftops, and a test bot clears them all in under seven minutes. It needs more to do before it's worth releasing.
