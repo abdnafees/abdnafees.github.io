@@ -38,10 +38,8 @@
   text: >
     A 3D browser game about kite battles over the rooftops of an old walled city.
     Cross a rival's string, sweep to cut it, and catch the kite as it falls.
-    It has 18 rooftops and 18 rivals, and it's out on itch.io.
+    It has 18 rooftops and 18 rivals, and it isn't out yet.
   next: Watch people play it without any help from me.
-  link: https://warload23.itch.io/kite-cutters
-  link_text: Play Kite Cutters
 
 - id: packet-defender
   name: Packet Defender
